@@ -1,6 +1,6 @@
 resource "aws_security_group" "app" {
   name        = "${var.project_name}-security-group"
-  description = "Allow HTTP and restricted SSH access"
+  description = "Allow HTTP application access"
   vpc_id      = var.vpc_id
 
   ingress {
