@@ -1,7 +1,7 @@
 variable "aws_region" {
   description = "AWS deployment region"
   type        = string
-  default     = "ap-south-1"
+  default     = "ap-southeast-2"
 }
 
 variable "project_name" {
@@ -31,4 +31,5 @@ variable "instance_type" {
 variable "docker_image" {
   description = "Public Docker Hub image"
   type        = string
+  default     = "sakshiitagi/project-2-flask-app:latest"
 }
